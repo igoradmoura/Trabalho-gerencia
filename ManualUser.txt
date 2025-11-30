@@ -1,0 +1,30 @@
+1. Objetivo
+
+O SGCM permite marcar, consultar e cancelar consultas médicas de forma rápida.
+
+2. Funcionalidades Principais
+Cadastrar Paciente
+
+Informe nome, idade e telefone.
+
+Clique em Salvar.
+
+Agendar Consulta
+
+Escolha o paciente.
+
+Escolha o médico e a data.
+
+Clique em Agendar.
+
+Listar Consultas
+
+Acesse o menu Consultas.
+
+Todas as consultas aparecerão na tela.
+
+Cancelar Consulta
+
+Selecione a consulta desejada.
+
+Clique em Cancelar.
