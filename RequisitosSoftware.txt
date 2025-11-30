@@ -1,0 +1,1 @@
+ O sistema permitirá que pacientes agendem consultas, visualizem horários disponíveis, recebam lembretes e acessem seu histórico. Os médicos poderão gerenciar horários, confirmar atendimentos e visualizar informações dos pacientes. A recepção poderá cadastrar usuários, controlar agenda e registrar atendimentos.
