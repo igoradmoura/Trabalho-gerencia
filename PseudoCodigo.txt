@@ -1,0 +1,56 @@
+INÍCIO
+
+    criar listaPacientes
+    criar listaMedicos
+    criar listaConsultas
+
+    ENQUANTO sistema estiver rodando FAÇA
+        exibir menu:
+            1 - Cadastrar paciente
+            2 - Cadastrar médico
+            3 - Agendar consulta
+            4 - Listar consultas
+            5 - Cancelar consulta
+            0 - Sair
+
+        ler opcao
+
+        SE opcao = 1 ENTÃO
+            ler nomePaciente
+            ler cpfPaciente
+            adicionar paciente à listaPacientes
+
+        SENÃO SE opcao = 2 ENTÃO
+            ler nomeMedico
+            ler especialidade
+            adicionar médico à listaMedicos
+
+        SENÃO SE opcao = 3 ENTÃO
+            ler cpfPaciente
+            procurar paciente na listaPacientes
+
+            ler nomeMedico
+            procurar médico na listaMedicos
+
+            ler dataConsulta
+            criar registroConsulta
+            adicionar à listaConsultas
+
+        SENÃO SE opcao = 4 ENTÃO
+            PARA cada consulta em listaConsultas
+                exibir paciente, médico, data
+
+        SENÃO SE opcao = 5 ENTÃO
+            ler idConsulta
+            procurar consulta em listaConsultas
+            remover consulta da lista
+
+        SENÃO SE opcao = 0 ENTÃO
+            parar sistema
+
+        SENÃO
+            exibir "opção inválida"
+
+    FIM ENQUANTO
+
+FIM
